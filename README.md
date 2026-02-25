@@ -4,8 +4,6 @@
 > **Author:** Alessio Flego  
 > **Dataset:** [UCI Banknote Authentication](https://archive.ics.uci.edu/dataset/267/banknote+authentication)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nickplas/Intro_to_ML_25-26/blob/main/challenges/challenge-one.ipynb)
-
 ---
 
 ## Project Overview
